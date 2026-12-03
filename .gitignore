@@ -1,0 +1,42 @@
+# Nextflow
+.nextflow/
+.nextflow.log*
+work/
+
+# Results and generated outputs
+results/
+nf_results/
+output/
+
+# Sequencing data
+data/
+
+# Reference databases
+resources/host_reference/
+resources/host_index/
+resources/kraken_db/
+resources/eggnog/
+resources/eggnog_db/
+resources/amrfinder_db/
+
+# Downloaded database archives
+*.tar.gz
+
+# Temporary files
+*.tmp
+*.bak
+*.log
+
+# R
+.Rhistory
+.RData
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
